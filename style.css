@@ -1,0 +1,249 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.navbar{
+   border-bottom: 7px solid rgb(105, 0, 0);
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   
+}
+.logo img{
+    padding-left: 800PX;
+    width: 280PX;
+    height: 100px;
+}
+
+.action{
+    display: flex;
+    gap: 15px;
+}
+ 
+.action img{
+    height: 20px;
+    width: 20px;
+    
+}
+
+.action img:hover{
+    padding-left: 5px;
+    padding-right: 5px;
+    cursor: pointer;
+}
+
+.main img{
+    width: 100%;
+    cursor: pointer;
+}
+
+.main-m{
+    cursor: pointer;
+}
+.center{
+    cursor: pointer;
+}
+
+.center-c{
+    cursor: pointer;
+}
+.center-cc{
+    cursor: pointer;
+}
+ 
+.promo{
+    cursor: pointer;
+}
+.promo-p{
+    cursor: pointer;
+}
+.shop a{
+   
+   
+    background-color: transparent;
+  color: #000;
+  border: 1.5px solid #000;
+  padding: 10px 32px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+ text-decoration: none;
+
+
+}
+.shop{
+    padding-left: 900px;
+    padding-top: 20px;
+}
+
+.shop a:hover{
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.insta{
+   text-align: center;
+    font-weight: 500;
+    padding-top: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 30px;
+
+}
+
+.slider-wrapper {
+  max-width: 1600px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+
+
+.slide img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.slide {
+    flex: 0 0 25%;   
+    scroll-snap-align:start;
+}
+
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.brand-footer {
+  max-width: 900px;
+  margin: 80px auto;
+  text-align: center;
+  color: #555;
+  line-height: 1.7;
+}
+
+.brand-footer h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.brand-footer .bold-text {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.brand-footer p {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.footer {
+  background: #132b4d;
+  color: #fff;
+  padding: 60px 40px;
+  font-family: Arial, sans-serif;
+}
+
+
+.newsletter {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.newsletter p {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.subscribe-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.subscribe-box input {
+  width: 420px;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+.subscribe-box input::placeholder {
+  color: #ddd;
+}
+
+.subscribe-box button {
+  background: #b12b3b;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  cursor: pointer;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.divider span {
+  width: 120px;
+  height: 1px;
+  background: #aaa;
+}
+
+.diamond {
+  width: 12px;
+  height: 12px;
+  border: 1px solid #aaa;
+  transform: rotate(45deg);
+  margin: 0 15px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.col h4 {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.col a {
+  display: block;
+  color: #ddd;
+  font-size: 14px;
+  margin-bottom: 10px;
+  text-decoration: none;
+}
+
+.col a:hover {
+  color: #fff;
+}
+
+.store-btn {
+  display: block;
+  width: 150px;
+  margin-bottom: 12px;
+}

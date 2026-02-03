@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 128 128" id="lock">
+  <path stroke="#000" stroke-linecap="round" stroke-width="6" d="M31 65.5C31 58.0442 37.0442 52 44.5 52L47.5 52 64 52 80.5 52 83.5 52C90.9558 52 97 58.0442 97 65.5V65.5L97 83V83C97 93.4934 88.4934 102 78 102L64 102 50 102C39.5066 102 31 93.4934 31 83V83L31 65.5V65.5zM83 50V45C83 34.5066 74.4934 26 64 26V26C53.5066 26 45 34.5066 45 45V50"></path>
+  <path stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" d="M64 81.5V72"></path>
+</svg>
